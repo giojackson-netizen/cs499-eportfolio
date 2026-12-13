@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Giovanni Jackson | Computer Science ePortfolio</title>
+  <style>
+    body { max-width: 48rem; margin: 3rem auto; padding: 0 1rem;
+            font: 17px/1.65 system-ui, sans-serif; color: #192c3d; }
+    h1, h2, h3 { line-height: 1.25; }
+    section { margin-top: 2rem; border-top: 1px solid #ccd5dd; }
+    a { color: #145783; }
+  </style>
+</head>
+<body><main>
+  <h1>Giovanni Jackson | Computer Science ePortfolio</h1>
+  <h2>Professional Self-Assessment</h2>
+  <p>Giovanni Jackson</p><p>CS 499</p><p>December 13, 2026</p><p>Self-Assement</p><p>In my biomedical engineering work, a technician searching for a replacement part needs to know what an empty inventory screen means. Are there zero parts available, or did the lookup fail? That question followed me into my computer science coursework at Southern New Hampshire University. I came into the program with experience troubleshooting equipment. I leave it better prepared to design the software that someone else will depend on to troubleshoot a problem. My goal is to build healthcare technology that helps technicians find reliable information while equipment is out of service.</p><p>Working on ICU and telemetry monitoring installations taught me how much a technical decision depends on the people who use the system. A biomedical engineer needs enough detail to trace a fault. A clinical stakeholder needs to know which monitoring functions are available and what the team should do next. Recording my capstone code review gave me practice making that same adjustment for a software audience. I could show a developer where a lookup happens, then explain to an advisor why seeing the full prerequisite chain matters when helping a student choose a course.</p><p>My Android Weight Tracker shows how I approach software design. I separated the screen, weight calculations, and SQLite storage so I could check a calculation independently of the interface. Using the account and date together as a database key lets a user correct a weigh-in without counting the day twice. Salted password hashes protect stored credentials, while account-scoped queries determine whose records a user can access. My professor identified a practical next test: sign in with two accounts on an emulator, restart the app, and check which records each account can see.</p><p>In the ABCU advising program, I measured the cost of a design choice. On 4,000 generated courses, the median time for 20,000 successful lookups fell from about 129 milliseconds with a vector to 0.33 milliseconds with a hash table across three local runs. My professor’s feedback pushed me to explain the cost as carefully as the gain. The index and sorted course list occupy extra memory. An explicit stack also uses memory, but it lets the program follow long prerequisite chains without adding a recursive call for every course.</p><p>The Grazioso Salvare dashboard brings me back to the inventory question. A rescue worker can now distinguish a search with zero matches from a database failure. I also learned to ask whether an index returns the same animals before judging its speed. My offline checks covered empty results and simulated failures. Measuring the index on the live course dataset remains open. Together, these projects show what I can bring to a healthcare software team: experience listening to the people doing the work, the ability to turn their needs into code, and the judgment to explain what my tests have established and what still needs verification.</p>
+  <section>
+    <h2>Code Review</h2>
+    <p><a href="https://youtu.be/SABoXbdVFus">Watch my CS 499 code review</a></p>
+  </section>
+  
+    <section>
+      <h2>Software Design and Engineering</h2>
+      <h3>Android Weight Tracker</h3>
+      <ul>
+        <li><a href="software-design/narrative.html">Read the enhancement narrative</a></li>
+        <li><a href="https://github.com/giojackson-netizen/cs499-eportfolio/tree/main/software-design/original">View original code</a></li>
+        <li><a href="https://github.com/giojackson-netizen/cs499-eportfolio/tree/main/software-design/enhanced">View enhanced code</a></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Algorithms and Data Structures</h2>
+      <h3>ABCU Advising Program</h3>
+      <ul>
+        <li><a href="algorithms/narrative.html">Read the enhancement narrative</a></li>
+        <li><a href="https://github.com/giojackson-netizen/cs499-eportfolio/tree/main/algorithms/original">View original code</a></li>
+        <li><a href="https://github.com/giojackson-netizen/cs499-eportfolio/tree/main/algorithms/enhanced">View enhanced code</a></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Databases</h2>
+      <h3>Grazioso Salvare Dashboard</h3>
+      <ul>
+        <li><a href="databases/narrative.html">Read the enhancement narrative</a></li>
+        <li><a href="https://github.com/giojackson-netizen/cs499-eportfolio/tree/main/databases/original">View original code</a></li>
+        <li><a href="https://github.com/giojackson-netizen/cs499-eportfolio/tree/main/databases/enhanced">View enhanced code</a></li>
+      </ul>
+    </section>
+</main></body>
+</html>

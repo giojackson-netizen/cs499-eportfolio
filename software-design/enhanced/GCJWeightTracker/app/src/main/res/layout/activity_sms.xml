@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/screenRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F5F8F7">
+
+    <LinearLayout
+        style="@style/Screen"
+        android:focusableInTouchMode="true">
+
+        
+
+        <TextView
+            style="@style/Heading"
+            android:text="@string/sms_title" />
+
+        <TextView
+            style="@style/Body"
+            android:text="@string/sms_explanation" />
+
+        <TextView
+            style="@style/Label"
+            android:labelFor="@id/phoneInput"
+            android:text="@string/phone_label" />
+
+        <EditText
+            android:id="@+id/phoneInput"
+            style="@style/Field"
+            android:hint="@string/phone_hint"
+            android:inputType="phone"
+            android:autofillHints="phone" />
+
+        <TextView
+            style="@style/Body"
+            android:text="@string/phone_note" />
+
+        <TextView
+            android:id="@+id/smsStatus"
+            style="@style/Label"
+            android:accessibilityLiveRegion="polite" />
+
+        <Button
+            android:id="@+id/allowSmsButton"
+            style="@style/PrimaryButton"
+            android:text="@string/allow_sms" />
+
+        <Button
+            android:id="@+id/skipSmsButton"
+            style="@style/SecondaryButton"
+            android:text="@string/skip_sms" />
+
+        <Button
+            android:id="@+id/backButton"
+            style="@style/SecondaryButton"
+            android:text="@string/back_weights" />
+
+    </LinearLayout>
+</ScrollView>

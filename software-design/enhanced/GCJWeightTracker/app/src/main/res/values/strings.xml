@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">GCJ Weight Tracker</string>
+    <string name="welcome">Your progress starts here</string>
+    <string name="login_description">Sign in to track your daily weight and work toward your goal.</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="login">Log In</string>
+    <string name="create_account">Create Account</string>
+    <string name="login_note">New here? Use a username and a password of at least 8 characters, then choose Create Account.</string>
+    <string name="required_login">Enter a username and password.</string>
+
+    <string name="dashboard">My Weight</string>
+    <string name="goal_label">Goal weight (lb)</string>
+    <string name="goal_hint">Enter your goal weight</string>
+    <string name="save_goal">Update Goal</string>
+    <string name="initial_goal">180</string>
+    <string name="goal_summary">Goal: %1$s lb</string>
+    <string name="goal_missing">Set a goal to track your progress.</string>
+    <string name="weight_invalid">Enter a weight greater than zero.</string>
+    <string name="progress_summary">Latest: %1$s lb • Distance from goal: %2$s lb</string>
+    <string name="no_entries">No entries yet. Add your first weight below.</string>
+    <string name="new_entry">Add or Update a Daily Weight</string>
+    <string name="date_label">Entry date</string>
+    <string name="weight_label">Weight (lb)</string>
+    <string name="weight_hint">Example: 190.5</string>
+    <string name="add_weight">Add Weight</string>
+    <string name="history">Weight History</string>
+    <string name="date_header">Date</string>
+    <string name="weight_header">Weight (lb)</string>
+    <string name="action_header">Action</string>
+    <string name="delete">Delete</string>
+    <string name="delete_description">Delete weight entry for %1$s</string>
+    <string name="delete_title">Delete entry?</string>
+    <string name="delete_message">Remove the entry for %1$s?</string>
+    <string name="cancel">Cancel</string>
+    <string name="sms_settings">SMS Notifications</string>
+    <string name="logout">Log Out</string>
+
+    <string name="sms_title">Goal Notifications</string>
+    <string name="sms_explanation">This screen manages SMS permission. Weight tracking is available with SMS turned off.</string>
+    <string name="phone_label">Notification phone number</string>
+    <string name="phone_hint">Enter a phone number</string>
+    <string name="phone_note">Optional for the permission demonstration.</string>
+    <string name="allow_sms">Allow SMS Permission</string>
+    <string name="skip_sms">Continue Without SMS</string>
+    <string name="back_weights">Back to My Weight</string>
+    <string name="sms_allowed">SMS permission: Allowed</string>
+    <string name="sms_off">SMS notifications: Off. You can still track your weight.</string>
+    <string name="sms_unavailable">SMS is unavailable on this device. You can still track your weight.</string>
+    <string name="sms_denied">SMS permission was not granted. Weight tracking is still available. If Android no longer displays the prompt, you can change permission in the app’s system settings.</string>
+</resources>

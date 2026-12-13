@@ -1,0 +1,29 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 8.0px 0.0px; font: 12.0px Times}
+    p.p2 {margin: 0.0px 0.0px 8.0px 0.0px; text-align: center; font: 12.0px Times}
+    p.p3 {margin: 10.0px 0.0px 0.0px 0.0px; font: 12.0px Times}
+  </style>
+</head>
+<body>
+<p class="p1">Giovanni Jackson</p>
+<p class="p1">CS 499</p>
+<p class="p1">11/16/2026</p>
+<p class="p2">Enhancing my Android Weight Tracker</p>
+<p class="p1">I created my Android weight tracker during Project Two in CS 360. I chose it for my ePortfolio because I track my weight alongside basketball and strength training. When I step on the scale, I want to know how this reading compares with my last one. My original app showed me how a weight log could look, but every time it started, it loaded the same two sample readings. For CS 499, I wanted to be able to sign in, record my own number, and come back to it a week later.</p>
+<p class="p3">Following one weigh-in through the app</p>
+<p class="p1">In the prototype, MainActivity handled everything from checking my input to storing my history. In the enhanced version, that activity still handles the date picker, buttons, and table. When I enter 192.5 pounds, WeightService checks the value and converts it to 1,925 tenths of a pound. TrackerRepository saves that number in SQLite with the date and the signed-in account. A second entry for the same account and date corrects the first. That lets me fix a typo without giving that day extra weight in my history.</p>
+<p class="p1">The summary also answers a question the original screen left open. If my goal is 190 pounds and my latest reading is 192, the app tells me I am two pounds above goal. If I weighed 194 four days earlier, it shows a change of −0.50 pounds per day between those readings. With one entry, it asks for another date. That distinction matters to me because I do not always weigh myself on consecutive days.</p>
+<p class="p3">What I learned and how it connects to my plan</p>
+<p class="p1">One design challenge was deciding what a date means. Two readings taken hours apart can belong to the same calendar day. Using a calendar date and a database key that combines the account and date gives the app one consistent rule. This supports Outcome 3 because I had to weigh a tradeoff: a daily log makes corrections straightforward, although it gives up the ability to track morning and evening readings separately.</p>
+<p class="p1">The separation of screen, calculation, and storage responsibilities supports Outcome 4. I can check a calculation with two sample readings without opening an emulator. For Outcome 5, login verifies a password against a salted password hash, and the repository scopes reads, edits, and deletes to the active account. The lesson I take back to my own biomed tracker idea is that every saved record needs a clear owner and a reliable way to retrieve it.</p>
+<p class="p1">My outcome plan still covers design tradeoffs, software engineering, and security, with Outcome 2 supported by explaining the changes here. The calculation checks and local SQLite checks passed. The remaining verification is to build the Android app and repeat the two-account and restart scenarios on an emulator.</p>
+</body>
+</html>

@@ -1,0 +1,13 @@
+
+# Local files and Android build output
+.DS_Store
+__MACOSX/
+._*
+.gradle/
+.idea/
+build/
+local.properties
+.ipynb_checkpoints/
+.env
+*.mov
+*.mp4

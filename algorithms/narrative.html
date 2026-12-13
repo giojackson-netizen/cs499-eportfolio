@@ -1,0 +1,27 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 10.0px 0.0px; font: 12.0px Times}
+    p.p2 {margin: 0.0px 0.0px 10.0px 0.0px; text-align: center; font: 12.0px Times}
+    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; min-height: 14.0px}
+    span.s1 {text-decoration: underline}
+  </style>
+</head>
+<body>
+<p class="p1">Giovanni Jackson</p>
+<p class="p1">CS 499</p>
+<p class="p1">11/19/2026</p>
+<p class="p2"><span class="s1">Milestone Three Enhancement</span></p>
+<p class="p1">I created the ABCU Advising Assistance Program during Project Two in CS 300. It lets an advisor load a course catalog, print the courses in order, and look up a course and its prerequisites. I chose it for my ePortfolio because I know what it feels like to plan out the classes I still need to graduate. If I look up CSCI400 and see that it requires CSCI350, my next question is what I have to take before CSCI350. My original program made me look up each course separately. The enhanced version answers that question in one search.</p>
+<p class="p1">In the original C++ program, I stored courses in a vector. Looking up a course meant checking records one at a time, and printing the catalog meant sorting it again. I changed the design so a hash table finds each course by number, while a separate list of course numbers is sorted once when the catalog loads. The tradeoff is extra memory for the index and the sorted list. On the supplied eight-course catalog, either design is practical. To see what happens with more records, I compared both versions on the same 4,000 generated courses. Across three local runs, the median time for the same 20,000 successful lookups was about 129 milliseconds with the vector and 0.33 milliseconds with the hash table. I timed loading and printing separately. The lookup result applies to this workload, and hash collisions can still slow a search.</p>
+<p class="p1">The hardest part was deciding what it means to encounter the same course twice. In the supplied catalog, two different branches under CSCI400 eventually lead to CSCI101. That is a valid shared requirement. A real problem would be a chain such as A requiring B, B requiring C, and C requiring A. I used depth-first search to track which courses are on the current path and which ones are already finished. Returning to a course on the active path identifies a cycle. Reaching a finished course lets the program skip work it already did. The report lists each prerequisite once, after its own requirements. This gives an advisor one valid order for those courses.</p>
+<p class="p1">I met my main Module One goal for Outcome 3 by choosing data structures for two different jobs and testing the tradeoffs. The working C++ enhancement also supports Outcome 4. For Outcome 5, I verified that an invalid replacement file leaves the previously loaded catalog available. I tested missing prerequisites, duplicate identifiers, a course requiring itself, and a cycle involving three courses. For Outcome 2, I can explain the difference between a shared requirement and a cycle using an example an advisor can follow. My outcome coverage plan stays the same. What changed in my thinking is how I judge a correct result. Finding every course is only part of the job. The order has to make sense to the person using it.</p>
+<p class="p3"><br></p>
+</body>
+</html>

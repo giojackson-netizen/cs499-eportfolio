@@ -1,0 +1,36 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 12.0px Times}
+    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; min-height: 14.0px}
+    span.s1 {text-decoration: underline}
+  </style>
+</head>
+<body>
+<p class="p1">Giovanni Jackson</p>
+<p class="p1">CS 499</p>
+<p class="p1">11/26/2026</p>
+<p class="p2"><span class="s1">Enhancing The Animal Rescue Database</span></p>
+<p class="p3"><br></p>
+<p class="p1">I built the Grazioso Salvare dashboard during Project Two in CS 340, using a Python database module from my earlier coursework. A rescue worker can select a rescue type, review matching shelter records, and locate an animal on a map. I chose this project because I recognized a problem from my hospital work. If my biomed tracker shows zero available parts, a technician needs to know whether inventory is actually empty or the lookup failed. A rescue worker looking at an empty table deserves the same clarity.</p>
+<p class="p3"><br></p>
+<p class="p1">When I put the original files together, I found that the notebook passed a username and password to a constructor that accepted neither. The module also returned an empty list when a read failed. I aligned the connection code and changed the dashboard so a successful search can report zero matches while a failed read displays a connection or filter message. The table now requests just the fields it displays. Moving the rescue rules into the database module also lets me reuse the same water-rescue criteria in a breed-count report and in the index comparison.</p>
+<p class="p3"><br></p>
+<p class="p1">The index decision took the most thought. A breed field can contain a mix or multiple breeds separated by a slash. Changing that search to an exact match could quietly exclude a dog the original dashboard included. I kept the breed rule and designed a compound index around animal type, sex, and age in weeks. My comparison script runs the water-rescue query with a collection scan and with that index, counts documents and keys examined, and checks that both paths return the same records. The index costs storage and adds work when records change. I still need the course dataset to determine how much scanning it saves.</p>
+<p class="p3"><br></p>
+<p class="p1">My Module One outcome plan still fits. Choosing how to compare the two query plans supports Outcome 3. Implementing the shared queries and MongoDB aggregation supports Outcome 4. Removing the embedded password from the shared files and keeping index creation separate from ordinary dashboard use support Outcome 5. This narrative supports Outcome 2 by explaining what a zero on the dashboard means to its user.</p>
+<p class="p3"><br></p>
+<p class="p1">The offline checks compared all four filter options with the original notebook, including reset. They also exercised an empty response, a sample record, an invalid filter, and a simulated database failure. What I learned was that checking a count alone can miss a problem: two searches could each return five animals and still disagree on which five qualify. My remaining verification is to run the notebook against the course database, compare the report total with the table, check a selected animal on the map, and record the actual index statistics.</p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+</body>
+</html>
